@@ -1,0 +1,29 @@
+.counter{
+    font-size: 24px;
+    margin: 20px;
+    text-align: center;
+    color: #333;
+    font-family: Arial, sans-serif;
+
+    
+    cursor: pointer;
+    transition: color 0.3s ease;
+
+}
+#para{
+    font-size: 18px;
+    color: #666;
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+}
+
+#btn{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
